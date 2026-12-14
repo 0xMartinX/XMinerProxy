@@ -43,24 +43,21 @@
 
 ### Linux x86_64
 
-安装工具需要 Bash、curl、root 权限和正在运行的 systemd。在 root 的 Bash 终端运行以下命令打开菜单。
+推荐 Ubuntu 系统，复制并运行下面这条命令，就会打开安装菜单。
 
 ```bash
-curl -fsSL -o xminer-install.sh \
-  https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/install.sh \
-  && bash xminer-install.sh
+bash <(curl -fsSL https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/install.sh)
 ```
 
-1. 首次安装输入 `1`。已有实例可输入 `2` 升级，或输入 `3` 安装指定版本。
-2. 新装完成后，程序位于 `/root/xminer`。安装工具会启动 systemd 服务并启用开机自启。
-3. 后台就绪后，在浏览器打开终端显示的「后台地址」。
+首次安装选 `1`，升级选 `2`，安装指定版本选 `3`。菜单还可启动、停止服务和修改 Web 端口。
 
 <p align="center">
   <a href="./assets/install-menu.webp"><img src="./assets/install-menu.webp" alt="XMiner 安装菜单节选，展示安装、更新、启动、停止和 Web 端口选项" width="620"></a>
 </p>
 
-> [!NOTE]
-> 一键安装或升级会调整系统网络参数和文件描述符限制，并关闭检测到的 UFW 或 firewalld。需要保留现有防火墙配置时，可下载顶部的 Linux 程序，赋予执行权限后手动运行。
+新装完成后，程序位于 `/root/xminer`。安装工具会启动服务并启用开机自启。后台就绪后，在浏览器打开终端显示的「后台地址」。
+
+一键安装或更新会调整网络设置，并关闭检测到的防火墙。想保留防火墙，可以下载页面顶部的 Linux 版手动运行。
 
 ### Windows x64
 
