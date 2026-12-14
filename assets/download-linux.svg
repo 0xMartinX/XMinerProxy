@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="40" viewBox="0 0 178 40">
+  <title>Download for Linux x86_64</title>
+  <rect x=".5" y=".5" width="177" height="39" rx="9" fill="#242d48" stroke="#6b7eb5"/>
+  <path transform="translate(9 8) scale(.82)" d="M4 17l6-6-6-6M12 19h8" fill="none" stroke="#bac9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="25" fill="#eff3ff" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Linux x86_64</text>
+  <path transform="translate(148 10) scale(.78)" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" fill="none" stroke="#bcc8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
