@@ -20,19 +20,19 @@
 
 ## 核心功能
 
-### <img src="./assets/icon-ports.svg" alt="" width="22" height="22"> 多币种矿池转发
+### <img src="./assets/icon-ports.svg" alt="" width="22" height="22" align="absmiddle"> 多币种矿池转发
 
 按币种创建代理端口，配置主矿池和备用矿池。按线路使用 TCP、TLS 或受支持的 XMT、XMG 接入方式，在同一控制台管理各条转发线路。
 
-### <img src="./assets/icon-dashboard.svg" alt="" width="22" height="22"> 算力与矿机监控
+### <img src="./assets/icon-dashboard.svg" alt="" width="22" height="22" align="absmiddle"> 算力与矿机监控
 
 查看实时和历史算力、今日与昨日同时间段对比、矿机在线状态、提交份额与延迟。通过流量和 CPU、内存图表同时掌握服务器负载。
 
-### <img src="./assets/icon-fleet.svg" alt="" width="22" height="22"> 多节点群控
+### <img src="./assets/icon-fleet.svg" alt="" width="22" height="22" align="absmiddle"> 多节点群控
 
 集中查看已授权节点的在线情况、币种和端口。批量编辑端口配置时可先预览变化，再应用到选定的节点。
 
-### <img src="./assets/icon-xmt.svg" alt="" width="22" height="22"> XMT / XMG 隧道
+### <img src="./assets/icon-xmt.svg" alt="" width="22" height="22" align="absmiddle"> XMT / XMG 隧道
 
 查看隧道状态、接入矿机与端口，管理客户端推送地址。可用协议取决于币种、所用客户端及线路配置。
 
@@ -43,10 +43,16 @@
 
 ### Linux x86_64
 
-推荐 Ubuntu 系统，复制并运行下面这条命令，就会打开安装菜单。
+推荐使用` Ubuntu `系统服务器。用 `root` 账号登录后，复制并运行下面这条命令，就会打开安装菜单。
 
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/install.sh)
+```
+
+如果你用的是 `ubuntu` 这类账号，可以运行下面这条。
+
+```bash
+sudo bash -c 'bash <(curl -fsSL https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/install.sh)'
 ```
 
 首次安装选 `1`，升级选 `2`，安装指定版本选 `3`。菜单还可启动、停止服务和修改 Web 端口。
