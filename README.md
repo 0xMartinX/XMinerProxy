@@ -47,10 +47,10 @@
 bash <(curl -fsSL https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/install.sh)
 ```
 
-如果你用的是 `ubuntu` 这类账号，可以运行下面这条。
+如果你用的是 `ubuntu` 这类账号，先运行下面这条，再复制上面命令运行。
 
 ```bash
-sudo bash -c 'bash <(curl -fsSL https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/install.sh)'
+sudo su'
 ```
 
 首次安装选 `1`，升级选 `2`，安装指定版本选 `3`。菜单还可启动、停止服务和修改 Web 端口。
