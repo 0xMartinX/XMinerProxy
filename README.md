@@ -10,10 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="#核心功能">核心功能</a> ·
-  <a href="#安装教程">安装教程</a> ·
-  <a href="#界面预览">界面预览</a> ·
-  <a href="https://github.com/0xMartinX/XMinerProxy/issues">问题反馈</a>
+  <a href="#核心功能">功能</a> ·
+  <a href="#安装教程">安装</a> ·
+  <a href="#界面预览">预览</a> ·
+  <a href="#支持算法与币种">币种</a> ·
+  <a href="#社区与支持">反馈</a> ·
+  <a href="#服务协议">服务协议</a>
 </p>
 
 ## 核心功能
@@ -85,6 +87,87 @@ sudo su
 
 [![XMT 隧道的在线设备数、网关状态和连接来源分布](./assets/xmt.webp)](./assets/xmt.webp)
 
-## 问题反馈
+## 支持算法与币种
 
-反馈时请附上系统版本、XMiner 版本、涉及的币种和协议，以及复现步骤。截图或日志中的连接凭据可先遮盖。 [提交 GitHub Issue](https://github.com/0xMartinX/XMinerProxy/issues)
+在 **创建代理** 里选择币种。部分币种还要选择矿机型号，具体选项以当前节点显示的列表为准。
+
+<p align="center">
+  <img src="./assets/supported-coins.svg" alt="常用币种示例，BTC、LTC、ZEC、BCH、ETC、PRL、KASPA、XMR" width="620">
+</p>
+
+<details>
+<summary><strong>查看算法与币种对照表</strong></summary>
+
+同池模式适用于 BTC 和 LTC。使用 XMT 接入矿机时，可选 BTC、LTC、PRL 和 ZEC。
+
+| 算法或类型 | 币种与机型选项 |
+| --- | --- |
+| SHA-256d | BTC、BCH、SPACE、FB |
+| Scrypt | LTC、BEL |
+| Equihash | ZEC、ZEN |
+| PearlHash | PRL |
+| Poseidon2 Goldilocks | QTC |
+| Etchash | ETC |
+| Ethash | ETHW、ETHF、AVS、BTN、CAU、CLO、DOGETHER、DUBX、EGAZ、ELH、PAC、PWR、REDEV2、RTH、UBQ、XPB、ZIL |
+| ETH1HASH | OCTA |
+| ETHHASH2D（双挖） | ETC+ZIL、ETHF+ZIL、ETHW+ZIL |
+| kHeavyHash | KASPA、KAS(>6.5T)、KAS(ks0,1,2)、KAS(ks3)、SDR(GPU)、SDR(KS0,1,2)、SDR(KS3)、ENX、PYI |
+| KAWPOW | RVN、AIPG、CLORE、NEOXA、NEURAI |
+| KAWPOW2 | MEWC |
+| GhostRider | RTM、MAXE、MECU、NIKI、RTC、SUBI |
+| RandomX | XMR、NEVO、ZEPH |
+| X11 | DASH、BLOCX |
+| BLAKE2b | SC、HNS |
+| BLAKE2s | KDA |
+| BLAKE3 | ALPH |
+| BLAKE3S | IRON |
+| Autolykos v2 | ERG |
+| Cuckatoo32 | GRIN |
+| DynexSolve | DNX |
+| Eaglesong | CKB |
+| KarlsenHash | KLS |
+| LBRY | LBC |
+| NexaPow | NEXA |
+| Octopus | CFX |
+| ProgPoW | SERO |
+| SHA512/256d | RXD |
+| zkSNARK | ALEO、ALEO(ICERIVER) |
+
+**只需要转发连接？** 选择 `NGINX` 即可。这个选项不统计算力，也不参与抽水。
+
+</details>
+
+## 社区与支持
+
+遇到问题可以先在 GitHub 上查找解决办法，也欢迎提出改进建议。
+
+<p align="center">
+  <a href="https://github.com/0xMartinX/XMinerProxy/issues"><img src="./assets/browse-issues.svg" alt="查看问题" width="140" height="40"></a>
+  <a href="https://github.com/0xMartinX/XMinerProxy/issues/new"><img src="./assets/new-issue.svg" alt="提交反馈" width="140" height="40"></a>
+</p>
+
+请附上系统版本、XMiner 版本、币种、协议和复现步骤。截图或日志中的密码和密钥请先遮住。
+
+## 特别感谢
+
+感谢各矿池公开接入说明，也感谢每一位帮忙测试、分享配置和反馈问题的用户。
+
+<p align="center">
+  <img src="./assets/pool-credits.svg" alt="F2Pool、Poolin、ViaBTC、AntPool" width="620">
+</p>
+
+## 服务协议
+
+> [!CAUTION]
+> XMiner 受香港法律监管。不同国家或地区的法律要求可能会限制此类产品与服务。使用前请确认您所在地区允许相关数字货币、矿机管理和矿池服务活动。
+
+<details>
+<summary>展开查看服务协议内容</summary>
+
+<picture>
+  <source media="(max-width: 469px)" srcset="./assets/service-agreement-mobile.svg">
+  <source media="(max-width: 719px)" srcset="./assets/service-agreement-medium.svg">
+  <img src="./assets/service-agreement.svg" alt="XMiner 受香港法律监管。不同国家和地区对数字货币、矿机管理及矿池服务的规定有所不同。&#10;受当地法律法规影响，部分地区或用户可能无法使用 XMiner 的全部或部分功能。&#10;XMiner 不提供 VPN 服务，无法让用户访问所在地区禁止访问的内容。&#10;XMiner 用于管理矿机、矿场和矿池转发线路，不以不正当手段获取矿机数据。矿机连接地址由设备所有者主动设置，确保其知晓矿机接入的服务和数据用途。&#10;您未被列入任何恐怖组织或恐怖活动人员名单，包括联合国安理会公布的相关名单。&#10;您未被任何国家或地区的行政、司法或执法机构限制或禁止使用 XMiner。&#10;本服务不面向古巴、伊朗、朝鲜、叙利亚的居民，也不向受相关制裁措施限制的其他用户提供。&#10;本服务不面向中国大陆及其他限制或禁止开展相关数字货币活动的国家或地区的居民。&#10;您确认，您使用 XMiner 及相关服务的行为符合所在国家或地区的法律、法规和政策。&#10;如您使用 XMiner 的行为违反适用法律、法规或政策，由此产生的法律风险和责任由您自行承担。在适用法律允许的范围内，您同意无条件且不可撤销地放弃就此向 XMiner 追索的权利。&#10;使用 XMiner 即表示您已阅读、理解并接受上述条款及限制。因您使用本软件产生的法律责任，由您依法承担。">
+</picture>
+
+</details>
