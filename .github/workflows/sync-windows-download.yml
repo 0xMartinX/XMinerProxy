@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - Windows/**
+      - README.md
       - .github/workflows/sync-windows-download.yml
   workflow_dispatch:
 
@@ -24,10 +25,10 @@ jobs:
         with:
           ref: main
 
-      - name: Copy the newest Windows executable to the download URL
+      - name: Point the README button to the newest Windows executable
         shell: bash
         run: |
-          target=Windows/xminer-latest.exe
+          button='(<a href=")[^"]+("[[:blank:]]*>[[:blank:]]*<img src="\./assets/download-windows\.svg")'
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
@@ -40,12 +41,18 @@ jobs:
               echo 'No versioned Windows executable found.' >&2
               exit 1
             fi
-            if cmp -s -- "$latest" "$target"; then
+            if [[ "$(grep -Ec -- "$button" README.md)" != 1 ]]; then
+              echo 'Expected one Windows download button in README.md.' >&2
+              exit 1
+            fi
+
+            url="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/$latest"
+            sed -i -E "s|$button|\1$url\2|" README.md
+            if git diff --quiet -- README.md; then
               exit 0
             fi
 
-            cp -- "$latest" "$target"
-            git add -- "$target"
+            git add -- README.md
             git commit -m "Sync Windows download ($(basename -- "$latest"))"
             if git push origin HEAD:main; then
               exit 0
