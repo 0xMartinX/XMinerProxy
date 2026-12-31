@@ -20,21 +20,46 @@
 
 ## 核心功能
 
-### <img src="./assets/icon-ports.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> 多币种矿池转发
-
-按币种创建代理端口，配置主矿池和备用矿池。按线路使用 TCP、TLS 或受支持的 XMT、XMG 接入方式，在同一控制台管理各条转发线路。
-
-### <img src="./assets/icon-dashboard.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> 算力与矿机监控
-
-查看实时和历史算力、今日与昨日同时间段对比、矿机在线状态、提交份额与延迟。通过流量和 CPU、内存图表同时掌握服务器负载。
-
-### <img src="./assets/icon-fleet.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> 多节点群控
-
-集中查看已授权节点的在线情况、币种和端口。批量编辑端口配置时可先预览变化，再应用到选定的节点。
-
-### <img src="./assets/icon-xmt.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> XMT / XMG 隧道
-
-查看隧道状态、接入矿机与端口，管理客户端推送地址。可用协议取决于币种、所用客户端及线路配置。
+<table>
+  <tbody>
+    <tr>
+      <td>
+        <img src="./assets/icon-ports.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>矿池代理转发</strong><br>
+        按币种创建代理端口，把矿机接到指定矿池，并可为每条线路设置备用矿池。
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="./assets/icon-fee.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>自定义费率</strong><br>
+        按端口设置抽取比例，线路支持时可选择标准模式或同池模式。
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="./assets/icon-xmt.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>安全传输</strong><br>
+        支持 TLS 加密，也可以搭配 XMT 客户端使用加密隧道和压缩传输。
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="./assets/icon-platforms.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>多平台部署</strong><br>
+        支持 Windows x64 和 Linux x86_64，Linux 可用安装脚本部署。
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="./assets/icon-dashboard.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>可视化后台</strong><br>
+        用浏览器查看算力走势、矿机在线情况、端口状态和运行日志。
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="./assets/icon-fleet.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>多节点群控</strong><br>
+        批量修改已授权节点的端口配置，先预览改动，再应用到选中的节点。
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## 安装教程
 
@@ -148,7 +173,7 @@ sudo su
 ## 服务协议
 
 > [!CAUTION]
-> XMiner 由 XMiner 运营方提供，适用香港特别行政区法律。不同国家或地区对数字货币、矿机管理、矿池服务的规定不同。使用前请确认你所在地区允许相关活动。受当地法律影响，部分地区或用户可能无法使用全部或部分功能。
+> XMiner 受香港法律监管。不同国家或地区的法律要求可能会限制此类产品与服务。使用前请确认您所在地区允许相关数字货币、矿机管理和矿池服务活动。
 
 <details>
 <summary>展开查看服务协议内容</summary>
