@@ -5,8 +5,8 @@
 <p align="center"><strong>用一个 Web 控制台配置转发线路、查看矿机状态、管理多台 XMiner 节点。</strong></p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/Windows/xminer-2.16.exe"><img src="./assets/download-windows.svg" alt="下载 XMiner Windows x64" width="178" height="40"></a>
-  <a href="https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/Linux/xminer-2.16"><img src="./assets/download-linux.svg" alt="下载 XMiner Linux x86_64" width="178" height="40"></a>
+  <a href="https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/Windows/xminer-latest.exe"><img src="./assets/download-windows.svg" alt="下载最新版 XMiner Windows x64" width="178" height="40"></a>
+  <a href="#安装教程"><img src="./assets/download-linux.svg" alt="查看 XMiner Linux x86_64 安装教程" width="178" height="40"></a>
 </p>
 
 <p align="center">
@@ -61,11 +61,11 @@ sudo su
 
 新装完成后，程序位于 `/root/xminer`。安装工具会启动服务并启用开机自启。后台就绪后，在浏览器打开终端显示的「后台地址」。
 
-一键安装或更新会调整网络设置，并关闭检测到的防火墙。想保留防火墙，可以下载页面顶部的 Linux 版手动运行。
+一键安装或更新会调整网络设置，并关闭检测到的防火墙。
 
 ### Windows x64
 
-1. 在上方点击 **Windows x64** 下载，或在平台目录选择所需版本的 `xminer-*.exe`。 [Windows 下载目录](https://github.com/0xMartinX/XMinerProxy/tree/main/Windows)
+1. 在上方点击 **Windows x64** 下载最新版。也可以在目录里选择指定版本。 [Windows 下载目录](https://github.com/0xMartinX/XMinerProxy/tree/main/Windows)
 2. 双击下载的程序运行，保持终端窗口开启。
 3. 按启动日志显示的协议和 Web 端口，用浏览器打开后台。
 
