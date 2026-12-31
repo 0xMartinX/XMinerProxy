@@ -20,48 +20,13 @@
 
 ## 核心功能
 
-<!-- 为 GitHub 计算列宽时漏算的图标预留空间。 -->
-
-<table>
-  <tbody>
-    <tr>
-      <td nowrap>
-        <img src="./assets/icon-ports.svg" alt="" width="22" height="22" align="absmiddle" hspace="3"> <strong>矿池转发</strong>&emsp;&ensp;
-      </td>
-      <td width="100%">     按币种开代理端口，可设置主矿池和备用矿池。</td>
-    </tr>
-    <tr>
-      <td nowrap>
-        <img src="./assets/icon-fee.svg" alt="" width="22" height="22" align="absmiddle" hspace="3"> <strong>费率设置</strong>&emsp;&ensp;
-      </td>
-      <td width="100%">     端口费率可调，线路支持时可选标准或同池模式。</td>
-    </tr>
-    <tr>
-      <td nowrap>
-        <img src="./assets/icon-xmt.svg" alt="" width="22" height="22" align="absmiddle" hspace="3"> <strong>安全传输</strong>&emsp;&ensp;
-      </td>
-      <td width="100%">     支持 TLS，搭配 XMT 客户端可加密并压缩传输。</td>
-    </tr>
-    <tr>
-      <td nowrap>
-        <img src="./assets/icon-platforms.svg" alt="" width="22" height="22" align="absmiddle" hspace="3"> <strong>跨平台</strong>&emsp;&ensp;
-      </td>
-      <td width="100%">     Windows x64 免安装，Linux x86_64 脚本安装。</td>
-    </tr>
-    <tr>
-      <td nowrap>
-        <img src="./assets/icon-dashboard.svg" alt="" width="22" height="22" align="absmiddle" hspace="3"> <strong>网页后台</strong>&emsp;&ensp;
-      </td>
-      <td width="100%">     查看算力走势、在线矿机、端口状态和日志。</td>
-    </tr>
-    <tr>
-      <td nowrap>
-        <img src="./assets/icon-fleet.svg" alt="" width="22" height="22" align="absmiddle" hspace="3"> <strong>节点群控</strong>&emsp;&ensp;
-      </td>
-      <td width="100%">     先预览改动，再批量修改已授权节点的端口配置。</td>
-    </tr>
-  </tbody>
-</table>
+<p>
+  <picture>
+    <source media="(max-width: 469px)" srcset="./assets/xminer-features-mobile.webp">
+    <source media="(max-width: 719px)" srcset="./assets/xminer-features-medium.webp">
+    <img src="./assets/xminer-features.webp" alt="矿池转发。按币种开代理端口，可设置主矿池和备用矿池。&#10;费率设置。端口费率可调，线路支持时可选标准或同池模式。&#10;安全传输。支持 TLS，搭配 XMT 客户端可加密并压缩传输。&#10;跨平台。Windows x64 免安装，Linux x86_64 脚本安装。&#10;网页后台。查看算力走势、在线矿机、端口状态和日志。&#10;节点群控。先预览改动，再批量修改已授权节点的端口配置。">
+  </picture>
+</p>
 
 ## 安装教程
 
