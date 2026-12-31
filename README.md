@@ -5,7 +5,7 @@
 <p align="center"><strong>用一个 Web 控制台配置转发线路、查看矿机状态、管理多台 XMiner 节点。</strong></p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/Windows/xminer-latest.exe"><img src="./assets/download-windows.svg" alt="下载最新版 XMiner Windows x64" width="178" height="40"></a>
+  <a href="https://raw.githubusercontent.com/0xMartinX/XMinerProxy/main/Windows/xminer-2.17.exe"><img src="./assets/download-windows.svg" alt="下载最新版 XMiner Windows x64" width="178" height="40"></a>
   <a href="#安装教程"><img src="./assets/download-linux.svg" alt="查看 XMiner Linux x86_64 安装教程" width="178" height="40"></a>
 </p>
 
