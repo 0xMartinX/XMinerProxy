@@ -85,14 +85,6 @@ sudo su
 
 [![XMT 隧道的在线设备数、网关状态和连接来源分布](./assets/xmt.webp)](./assets/xmt.webp)
 
-### 手机端
-
-使用手机浏览器查看算力，筛选币种和协议，并进入单条线路的端口详情。
-
-<p align="center">
-  <a href="./assets/mobile.webp"><img src="./assets/mobile.webp" alt="手机端 BTC 仪表盘，展示算力曲线、端口卡片和底部导航" width="320"></a>
-</p>
-
 ## 问题反馈
 
 反馈时请附上系统版本、XMiner 版本、涉及的币种和协议，以及复现步骤。截图或日志中的连接凭据可先遮盖。 [提交 GitHub Issue](https://github.com/0xMartinX/XMinerProxy/issues)
