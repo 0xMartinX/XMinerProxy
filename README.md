@@ -14,8 +14,8 @@
   <a href="#安装教程">安装</a> ·
   <a href="#界面预览">预览</a> ·
   <a href="#支持算法与币种">币种</a> ·
-  <a href="#社区与支持">反馈</a> ·
-  <a href="#服务协议">服务协议</a>
+  <a href="#服务协议">服务协议</a> ·
+  <a href="#社区与支持">反馈</a>
 </p>
 
 ## 核心功能
@@ -137,17 +137,6 @@ sudo su
 
 </details>
 
-## 社区与支持
-
-遇到问题可以先在 GitHub 上查找解决办法，也欢迎提出改进建议。
-
-<p align="center">
-  <a href="https://github.com/0xMartinX/XMinerProxy/issues"><img src="./assets/browse-issues.svg" alt="查看问题" width="140" height="40"></a>
-  <a href="https://github.com/0xMartinX/XMinerProxy/issues/new"><img src="./assets/new-issue.svg" alt="提交反馈" width="140" height="40"></a>
-</p>
-
-请附上系统版本、XMiner 版本、币种、协议和复现步骤。截图或日志中的密码和密钥请先遮住。
-
 ## 特别感谢
 
 感谢各矿池公开接入说明，也感谢每一位帮忙测试、分享配置和反馈问题的用户。
@@ -171,3 +160,14 @@ sudo su
 </picture>
 
 </details>
+
+## 社区与支持
+
+遇到问题可以先在 GitHub 上查找解决办法，也欢迎提出改进建议。
+
+<p align="center">
+  <a href="https://github.com/0xMartinX/XMinerProxy/issues"><img src="./assets/browse-issues.svg" alt="查看问题" width="140" height="40"></a>
+  <a href="https://github.com/0xMartinX/XMinerProxy/issues/new"><img src="./assets/new-issue.svg" alt="提交反馈" width="140" height="40"></a>
+</p>
+
+请附上系统版本、XMiner 版本、币种、协议和复现步骤。截图或日志中的密码和密钥请先遮住。
