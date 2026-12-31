@@ -1,0 +1,58 @@
+name: Sync Windows download
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - Windows/**
+      - .github/workflows/sync-windows-download.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: windows-download
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Copy the newest Windows executable to the download URL
+        shell: bash
+        run: |
+          target=Windows/xminer-latest.exe
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          for attempt in 1 2 3; do
+            base=$(git rev-parse HEAD)
+            latest=$(git ls-files -- Windows/ |
+              awk '/^Windows\/xminer-[0-9]+(\.[0-9]+){1,2}\.exe$/' |
+              LC_ALL=C sort -V | tail -n 1)
+            if [[ -z "$latest" ]]; then
+              echo 'No versioned Windows executable found.' >&2
+              exit 1
+            fi
+            if cmp -s -- "$latest" "$target"; then
+              exit 0
+            fi
+
+            cp -- "$latest" "$target"
+            git add -- "$target"
+            git commit -m "Sync Windows download ($(basename -- "$latest"))"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            # Retry only when another commit moved main after checkout.
+            git fetch --depth=1 origin main
+            [[ "$(git rev-parse FETCH_HEAD)" != "$base" && "$attempt" -lt 3 ]] || exit 1
+            git checkout --detach FETCH_HEAD
+          done
