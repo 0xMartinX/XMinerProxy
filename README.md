@@ -24,39 +24,39 @@
   <tbody>
     <tr>
       <td>
-        <img src="./assets/icon-ports.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>矿池代理转发</strong><br>
-        按币种创建代理端口，把矿机接到指定矿池，并可为每条线路设置备用矿池。
+        <img src="./assets/icon-ports.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>矿池代理转发</strong>
       </td>
+      <td>按币种开代理端口，可设置主矿池和备用矿池。</td>
     </tr>
     <tr>
       <td>
-        <img src="./assets/icon-fee.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>自定义费率</strong><br>
-        按端口设置抽取比例，线路支持时可选择标准模式或同池模式。
+        <img src="./assets/icon-fee.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>自定义费率</strong>
       </td>
+      <td>按端口设置抽取比例，线路支持时可选标准或同池模式。</td>
     </tr>
     <tr>
       <td>
-        <img src="./assets/icon-xmt.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>安全传输</strong><br>
-        支持 TLS 加密，也可以搭配 XMT 客户端使用加密隧道和压缩传输。
+        <img src="./assets/icon-xmt.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>安全传输</strong>
       </td>
+      <td>支持 TLS，搭配 XMT 客户端可加密并压缩传输。</td>
     </tr>
     <tr>
       <td>
-        <img src="./assets/icon-platforms.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>多平台部署</strong><br>
-        支持 Windows x64 和 Linux x86_64，Linux 可用安装脚本部署。
+        <img src="./assets/icon-platforms.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>多平台部署</strong>
       </td>
+      <td>支持 Windows x64 和 Linux x86_64，Linux 可用脚本安装。</td>
     </tr>
     <tr>
       <td>
-        <img src="./assets/icon-dashboard.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>可视化后台</strong><br>
-        用浏览器查看算力走势、矿机在线情况、端口状态和运行日志。
+        <img src="./assets/icon-dashboard.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>可视化后台</strong>
       </td>
+      <td>在浏览器看算力走势、在线矿机、端口状态和日志。</td>
     </tr>
     <tr>
       <td>
-        <img src="./assets/icon-fleet.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>多节点群控</strong><br>
-        批量修改已授权节点的端口配置，先预览改动，再应用到选中的节点。
+        <img src="./assets/icon-fleet.svg" alt="" width="22" height="22" align="absmiddle" hspace="6"> <strong>多节点群控</strong>
       </td>
+      <td>先预览改动，再批量修改已授权节点的端口配置。</td>
     </tr>
   </tbody>
 </table>
