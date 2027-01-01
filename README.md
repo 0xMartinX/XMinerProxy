@@ -155,6 +155,13 @@ sudo su
 
 ## 社区与支持
 
+<p>
+  <picture>
+    <source media="(max-width: 469px)" srcset="./assets/xminer-developer-support-mobile.webp">
+    <img src="./assets/xminer-developer-support.webp" width="560" alt="XMiner 或定制版的开发者服务费固定为 2‰（千分之二）。有问题欢迎交流，也可咨询定制或免服务费版本。交流与咨询入口占位。">
+  </picture>
+</p>
+
 遇到问题可以先在 GitHub 上查找解决办法，也欢迎提出改进建议。
 
 <p align="center">
