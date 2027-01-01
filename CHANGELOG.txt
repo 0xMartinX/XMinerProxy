@@ -1,0 +1,12 @@
+[2.17]
+[CN]
+提供 76 种接入选项，含纯转发。BTC、LTC、ETC、ZEC、PRL、KAS、ALEO 等币种支持代理转发和自定义抽水费率。
+优化 XMT 加密模块。
+修复若干已知问题。
+提升程序运行稳定性。
+
+[EN]
+XMiner offers 76 connection options, including transparent TCP forwarding. Mining proxies for BTC, LTC, ETC, ZEC, PRL, KAS, ALEO, and other coins support custom fee rates.
+Optimized the XMT encryption module.
+Fixed several known issues.
+Improved application stability.
